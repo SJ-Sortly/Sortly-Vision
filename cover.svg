@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="364" viewBox="0 0 1280 364" role="img" aria-labelledby="name desc">
+  <title id="name">Sortly Vision</title>
+  <desc id="desc">An illustrated mountain print with four stars and two matching files, RAW and JPEG.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#779b99"/><stop offset="1" stop-color="#f5dcab"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="358" height="207" rx="2"/></clipPath>
+    <path id="star" d="M0-11 3.2-3.6 11-3.4 5 2.1 6.7 10 0 5.9 -6.7 10 -5 2.1 -11-3.4 -3.2-3.6Z"/>
+    <g id="landscape" clip-path="url(#frame)">
+      <rect width="358" height="207" fill="url(#sky)"/>
+      <circle cx="239" cy="63" r="30" fill="#ffe8bc"/>
+      <path d="M0 120 65 100 102 104 161 81 191 88 266 48 288 60 337 44 358 59V207H0" fill="#718e86"/>
+      <path d="M0 82 30 97 87 62 109 72 122 61 167 93 203 105 260 91 277 98 343 67 358 74V207H0" fill="#476d68"/>
+      <path d="M0 144 53 128 123 139 168 154 261 140 358 125V207H0" fill="#a2bbb1"/>
+      <path d="M0 71 63 102 115 133 179 148 93 153 0 171M358 87 318 109 275 114 252 131 219 141 358 136" fill="#254c49"/>
+      <path d="M201 153h43m-97 8h61m-33 12h54" fill="none" stroke="#ffebc3" opacity=".8" stroke-width="2"/>
+      <path d="M0 187 45 180 81 185 106 198 175 207H0M358 148 279 158 233 188 190 207H358" fill="#183b38"/>
+    </g>
+  </defs>
+  <rect x="0" width="1280" height="364" rx="18" fill="#102923"/>
+  <g transform="translate(64 0)">
+    <g stroke="#bde9d5" stroke-width="2.5" fill="none" stroke-linecap="round">
+      <path d="M0 90V72H18M33 86v18H15"/>
+    </g>
+    <text x="52" y="96" fill="#bde9d5" style="font: 600 18px Arial,sans-serif;letter-spacing:3.4px">PHOTO TOOLS</text>
+    <text x="-3" y="213" fill="#faf7ec" style="font: italic 106px Georgia,serif;letter-spacing:-4.6px">Sortly Vision<tspan fill="#bde9d5">.</tspan></text>
+    <text x="2" y="281" fill="#d9e3da" style="font: 27px Arial,sans-serif;letter-spacing:.4px">Photo Ratings<tspan fill="#86b5a6">　/　</tspan>RAW Pair</text>
+  </g>
+  <g transform="translate(740 74) rotate(-8 192 135)">
+    <rect width="382" height="272" fill="#c9d5cc" rx="6"/>
+    <use xlink:href="#landscape" x="12" y="12" opacity=".7"/>
+    <text x="25" y="255" fill="#1c3d35" style="font: bold 18px monospace">RAW</text>
+  </g>
+  <g transform="translate(831 36) rotate(5 192 135)">
+    <rect width="382" height="272" fill="#fffbec" rx="6"/>
+    <use xlink:href="#landscape" x="12" y="12"/>
+    <text x="23" y="253" fill="#1c3d35" style="font: bold 18px monospace">JPEG</text>
+    <g transform="translate(223 246)" fill="#24554b">
+      <use xlink:href="#star"/><use xlink:href="#star" x="30"/><use xlink:href="#star" x="60"/><use xlink:href="#star" x="90"/>
+      <use xlink:href="#star" x="120" fill="none" stroke="#78958b" stroke-width="1.8"/>
+    </g>
+  </g>
+</svg>

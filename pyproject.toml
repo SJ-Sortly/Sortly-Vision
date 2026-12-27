@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sortly-vision-tools"
+version = "0.1.0"
+description = "Read embedded photo ratings and check RAW + JPEG pairs offline."
+readme = "README.en.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Sortly Vision"}]
+keywords = ["photography", "exif", "xmp", "raw", "jpeg"]
+dependencies = []
+classifiers = [
+    "Environment :: Console",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Multimedia :: Graphics",
+]
+
+[project.scripts]
+photo-ratings = "photo_ratings:main"
+raw-pair = "raw_pair:main"
+
+[project.urls]
+Homepage = "https://sortlyvision.com/"
+Repository = "https://github.com/SJ-Sortly/Sortly-Vision"
+Issues = "https://github.com/SJ-Sortly/Sortly-Vision/issues"
+
+[tool.setuptools]
+py-modules = ["photo_ratings", "raw_pair"]
